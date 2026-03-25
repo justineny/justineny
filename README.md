@@ -1,10 +1,9 @@
 # Justine Yglesias
 
 - 👋 Hi, I’m @justineny
-- 👀 I’m interested in reading and building legos!
-- 🌱 I’m currently learning fullstack/web development
-- 💞️ I’m looking to collaborate on anything Web Development related!
-- 📫 How to reach me ... justinenyglesias@gmail.com
+- 👀 I love reading!
+- 🌱 I’m currently learning IOS App Development
+- 💞️ I’m looking to collaborate on anything IOS related!
 - 😄 Pronouns: she/her
 - ⚡ Fun fact: I love Buldok ramen ☺️
 
