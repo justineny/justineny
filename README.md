@@ -2,8 +2,8 @@
 
 - 👋 Hi, I’m @justineny
 - 👀 I love reading!
-- 🌱 I’m currently learning IOS App Development
-- 💞️ I’m looking to collaborate on anything IOS related!
+- 🌱 I’m currently studying Bioinformatics
+- 💞️ I’m looking to collaborate on anything related!
 - 😄 Pronouns: she/her
 - ⚡ Fun fact: I love Buldok ramen ☺️
 
