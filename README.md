@@ -2,7 +2,7 @@
 
 - 👋 Hi, I’m @justineny
 - 👀 I love reading!
-- 🌱 I’m currently studying Bioinformatics
+- 🌱 I’m currently studying Full Stack Development
 - 💞️ I’m looking to collaborate on anything related!
 - 😄 Pronouns: she/her
 - ⚡ Fun fact: I love Buldok ramen ☺️
